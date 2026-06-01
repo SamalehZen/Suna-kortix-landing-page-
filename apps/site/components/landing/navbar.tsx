@@ -1,6 +1,7 @@
 "use client";
 
 import { Logo } from "@/components/landing/logo";
+import { ThemeToggle } from "@/components/landing/theme-toggle";
 import { Button } from "@/components/ui/button";
 import {
   NavigationMenu,
@@ -255,6 +256,7 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <Button
             className="text-sm max-sm:hidden"
             size="sm"
