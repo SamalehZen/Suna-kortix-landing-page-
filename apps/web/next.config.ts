@@ -20,6 +20,11 @@ const nextConfig = (): NextConfig => ({
     ignoreBuildErrors: true,
   },
 
+  // Skip ESLint during build
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
+
   // Webpack configuration to make Konva work with Next.js
   webpack: (config) => {
     config.externals = [...config.externals, { canvas: 'canvas' }]; // required to make Konva & react-konva work

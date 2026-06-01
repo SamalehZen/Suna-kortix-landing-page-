@@ -910,15 +910,6 @@ function MembersCard({
                     </Badge>
                   )
                 }
-                    {member.account_role === 'member' &&
-                    typeof member.explicit_project_count === 'number' ? (
-                      <span>
-                        {member.explicit_project_count} project
-                        {member.explicit_project_count === 1 ? '' : 's'}
-                      </span>
-                    ) : null}
-                  </InlineMeta>
-                }
                 trailing={
                   <>
                     <div className="hidden items-center gap-1.5 sm:flex">
